@@ -103,4 +103,4 @@ QISMART/
 ```
 
 ## 📄 License
-This project is developed for clinical quality improvement research. See [LICENSE](LICENSE) for details.
+This project is developed for clinical quality improvement research.
